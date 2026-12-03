@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixel Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <i class="fa-solid fa-mug-hot"></i>
+        <span>Pixel Cafe</span>
+      </a>
+      <div class="header__user">
+        <span class="greeting">Hi, <span id="userName">Guest</span>!</span>
+        <button class="btn btn--soft btn--sm" id="setNameBtn" type="button">
+          <i class="fa-solid fa-user"></i> Set name
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero__content">
+        <p class="eyebrow">Fresh every morning</p>
+        <h1 class="hero__title">Great coffee, <span class="accent">pixel perfect</span></h1>
+        <p class="hero__text">
+          Order your favorite drinks and bakes in a few clicks. Free delivery on orders over $20.
+        </p>
+        <a href="#menu" class="btn btn--primary">See the menu <i class="fa-solid fa-arrow-down"></i></a>
+      </div>
+
+      <div class="hero__media">
+        <svg viewBox="0 0 540 410" role="img" aria-label="Top view of a latte with heart art">
+          <defs>
+            <g id="bean">
+              <ellipse rx="14" ry="22" fill="var(--color-dark)" />
+              <path d="M0 -18 C -7 -6, 7 6, 0 18" stroke="var(--color-bean-line)" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            </g>
+          </defs>
+          <rect width="540" height="410" fill="var(--color-media-bg)" />
+          <circle cx="510" cy="20" r="135" fill="var(--color-media-circle)" />
+          <circle cx="50" cy="410" r="160" fill="var(--color-media-circle)" />
+
+          <circle cx="278" cy="222" r="168" fill="var(--color-shadow)" />
+          <circle cx="270" cy="214" r="168" fill="var(--color-white)" />
+          <rect x="330" y="190" width="120" height="44" rx="22" fill="var(--color-white)" />
+          <circle cx="270" cy="214" r="142" fill="var(--color-cream)" />
+          <circle cx="270" cy="214" r="114" fill="var(--color-white)" />
+          <circle cx="270" cy="214" r="94" fill="var(--color-dark)" />
+          <circle cx="270" cy="214" r="84" fill="var(--color-coffee)" />
+          <path d="M270 262 C 225 228, 220 200, 232 186 C 246 170, 266 176, 270 192 C 274 176, 294 170, 308 186 C 320 200, 315 228, 270 262 Z" fill="var(--color-white)" />
+
+          <use href="#bean" transform="translate(110 38) rotate(25)" />
+          <use href="#bean" transform="translate(68 80) rotate(-30)" />
+          <use href="#bean" transform="translate(58 275) rotate(60)" />
+          <use href="#bean" transform="translate(500 295) rotate(-15)" />
+          <use href="#bean" transform="translate(475 345) rotate(40)" />
+        </svg>
+      </div>
+    </section>
+
+    <section class="menu container" id="menu">
+      <h2 class="section-title">Our Menu</h2>
+
+      <div class="menu__layout">
+        <div class="menu__grid" id="menuGrid"></div>
+
+        <aside class="order-card">
+          <h3 class="order-card__title"><i class="fa-solid fa-receipt"></i> Your Order</h3>
+
+          <ul class="order-items" id="orderItems"></ul>
+
+          <div class="order-row">
+            <span>Cafe Status</span>
+            <span class="status" id="cafeStatus"></span>
+          </div>
+          <div class="order-row" id="subtotalRow" hidden>
+            <span>Subtotal</span>
+            <span id="subtotal">$0</span>
+          </div>
+          <div class="order-row" id="deliveryRow" hidden>
+            <span>Delivery</span>
+            <span id="delivery">$0</span>
+          </div>
+          <div class="order-row">
+            <span>Promo discount</span>
+            <span class="discount" id="discount">-0$</span>
+          </div>
+          <div class="order-row order-row--total" id="totalRow" hidden>
+            <span>Total</span>
+            <span id="total">$0</span>
+          </div>
+
+          <div class="order-card__actions">
+            <button class="btn btn--soft btn--block" id="promoBtn" type="button">
+              <i class="fa-solid fa-tag"></i> Apply promo code
+            </button>
+            <button class="btn btn--primary btn--block" id="checkoutBtn" type="button">
+              <i class="fa-solid fa-truck-fast"></i> Checkout
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__social">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+    <p>&copy; <span id="year"></span> Pixel Café. All rights reserved.</p>
+  </footer>
+
+  <dialog class="dialog" id="dialog">
+    <form method="dialog" class="dialog__form" id="dialogForm">
+      <h3 class="dialog__title" id="dialogTitle"></h3>
+      <input class="dialog__input" id="dialogInput" type="text" autocomplete="off" />
+      <p class="dialog__hint" id="dialogHint"></p>
+      <div class="dialog__actions">
+        <button class="btn btn--soft btn--sm" value="cancel" type="submit" formnovalidate>Cancel</button>
+        <button class="btn btn--primary btn--sm" value="confirm" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

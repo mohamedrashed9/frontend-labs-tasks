@@ -1,0 +1,14 @@
+.demo {
+  color: white;
+  background-image: url(../media/task3-1.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 400px;
+}
+.notes {
+  background-color: rgb(250, 238, 186);
+}
+.form {
+  background-color: #155e77;
+  color: white;
+}

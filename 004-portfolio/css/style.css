@@ -1,0 +1,164 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+body {
+  font-family: cursive;
+}
+
+/* Nav */
+
+.header-home {
+  width: 100%;
+  border-bottom: 1px solid #ddd;
+}
+.header-home nav a {
+  display: inline-block;
+  color: #333;
+  margin-left: 5px;
+  padding: 15px 10px;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+#nav {
+  padding-left: 30px;
+}
+
+/* Hero  */
+
+#hero {
+  height: 350px;
+  background-image: url(../media/task4-heading.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  text-align: center;
+  padding-top: 100px;
+  color: white;
+}
+
+#hero h2 {
+  padding-bottom: 5px;
+  font-size: 38px;
+}
+
+#hero p {
+  color: white;
+  padding-bottom: 10px;
+  font-size: 16px;
+}
+
+#hero a {
+  display: inline-block;
+  padding: 10px 25px;
+  border: 1px solid #851549;
+  color: white;
+  margin-top: 5px;
+  border-radius: 10px;
+  background-color: #851549;
+  text-decoration: none;
+}
+
+#about {
+  padding: 30px;
+}
+#about p {
+  margin-top: 5px;
+  word-spacing: 5px;
+}
+
+/* Skills badges */
+
+#skills {
+  background-color: #f3efef;
+  padding: 25px;
+}
+
+#skills span {
+  display: inline-block;
+  border: 1px solid #555;
+  border-radius: 3px;
+  margin-top: 7px;
+  margin-right: 7px;
+  padding: 6px 12px;
+}
+
+/* Projects cards */
+
+#projects {
+  padding: 30px;
+}
+
+#projects h2 {
+  padding-left: 10px;
+}
+
+#projects .card {
+  display: inline-block;
+  border: 1px solid #ccc;
+  margin: 20px;
+  padding: 20px;
+  width: 200px;
+}
+
+#projects .card img {
+  width: 150px;
+  height: 110px;
+}
+
+/* Conatct Me */
+
+#contact {
+  padding: 30px;
+  background-color: #f3efef;
+}
+
+#contact form {
+  width: 400px;
+}
+#contact label {
+  display: block;
+  padding-top: 10px;
+}
+#contact input {
+  width: 400px;
+  height: 20px;
+}
+#contact textarea {
+  width: 400px;
+  height: 100px;
+}
+
+#contact .submit {
+  border: 2px solid black;
+  text-decoration: underline;
+  width: 30%;
+  height: 40px;
+  background-color: transparent;
+  font-family: cursive;
+  font-weight: bold;
+}
+
+/* Testimonials: decoration as fits */
+
+#testimonials {
+  padding: 20px;
+}
+
+#testimonials .pe {
+  font-style: italic;
+}
+#testimonials .pa {
+  direction: rtl;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background-color: #222222;
+  padding: 20px;
+  color: #ffffffff;
+}

@@ -1,0 +1,263 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GearUp | Outdoor Gear & Pack Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              sand: "#f6f4ee",
+              forest: "#1b2b25",
+              sun: "#f9b94f",
+              cream: "#fdf0c9",
+              muted: "#5f6762",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body id="top" class="bg-sand font-sans text-forest antialiased">
+    <!-- Header -->
+    <header class="border-b border-forest/30">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <a href="#top" class="text-xl font-extrabold tracking-tight">GearUp</a>
+        <nav class="flex gap-5 text-sm font-semibold">
+          <a href="#featured" class="hover:text-forest/70">Featured</a>
+          <a href="#catalog" class="hover:text-forest/70">Catalog</a>
+          <a href="#catalog" class="hover:text-forest/70">Compare</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-6">
+      <!-- Hero -->
+      <section id="featured" class="mt-8 grid overflow-hidden rounded-3xl bg-forest md:grid-cols-2">
+        <div class="flex flex-col justify-center px-8 py-12 md:px-12">
+          <p class="text-xs font-bold uppercase tracking-wide text-sun">Featured Backpack</p>
+          <h1 class="mt-6 text-5xl font-black tracking-tight text-white lg:text-6xl">TrailPack 35L</h1>
+          <p class="mt-6 max-w-md text-lg leading-relaxed text-white/90">
+            Pack up for a full day on the trail or a light overnight trip. A 35-liter main compartment gives your layers
+            and essentials room to spare.
+          </p>
+          <div class="mt-8">
+            <a
+              href="#catalog"
+              class="inline-block rounded-lg bg-sun px-5 py-3 text-sm font-bold text-forest hover:brightness-95"
+            >
+              Explore Gear
+            </a>
+          </div>
+        </div>
+        <div class="aspect-square md:aspect-auto">
+          <img
+            src="media/trailpack-hero.jpg"
+            alt="TrailPack 35L backpack on a rock in the mountains"
+            class="h-full w-full object-cover"
+          />
+        </div>
+      </section>
+
+      <!-- Catalog -->
+      <section id="catalog" class="mt-16">
+        <h2 class="text-4xl font-extrabold tracking-tight">Gear Catalog</h2>
+        <p class="mt-1 text-sm text-muted">Backpacks, camp essentials, and accessories for the trail.</p>
+
+        <div class="mt-6 grid gap-5 lg:grid-cols-[165px_1fr]">
+          <!-- Sidebar -->
+          <aside class="self-start rounded-2xl border border-black/10 bg-white p-4">
+            <h3 class="px-2 text-sm font-bold">Categories</h3>
+            <ul class="mt-2 text-sm text-muted">
+              <li><a href="#" class="block px-2 py-2 hover:text-forest">Backpacks</a></li>
+              <li><a href="#" class="block px-2 py-2 hover:text-forest">Camping</a></li>
+              <li><a href="#" class="block px-2 py-2 hover:text-forest">Accessories</a></li>
+            </ul>
+            <button
+              type="button"
+              class="mt-1 w-full rounded-lg border border-black/10 bg-white px-3 py-2.5 text-xs font-bold shadow-sm hover:bg-sand"
+            >
+              Compare packs
+            </button>
+          </aside>
+
+          <!-- Products -->
+          <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+            <article class="overflow-hidden rounded-2xl border border-black/10 bg-white">
+              <div class="relative aspect-square">
+                <img src="media/trailpack.jpg" alt="TrailPack 35L" class="h-full w-full object-cover" />
+                <span class="absolute left-3 top-3 rounded-full bg-cream px-2.5 py-1 text-[11px] font-bold">
+                  Best Seller
+                </span>
+              </div>
+              <div class="p-5">
+                <p class="text-xs text-muted">Backpacks</p>
+                <h3 class="mt-1 text-lg font-bold">TrailPack 35L</h3>
+                <p class="mt-2 text-sm leading-relaxed text-muted">
+                  A roomy hiking pack for full-day trails and light overnight trips.
+                </p>
+                <p class="mt-4 text-lg font-extrabold">$79</p>
+              </div>
+            </article>
+
+            <article class="overflow-hidden rounded-2xl border border-black/10 bg-white">
+              <div class="aspect-square">
+                <img src="media/dayhike.jpg" alt="DayHike 18L" class="h-full w-full object-cover" />
+              </div>
+              <div class="p-5">
+                <p class="text-xs text-muted">Backpacks</p>
+                <h3 class="mt-1 text-lg font-bold">DayHike 18L</h3>
+                <p class="mt-2 text-sm leading-relaxed text-muted">
+                  A compact daypack with room for water, layers, and the essentials.
+                </p>
+                <p class="mt-4 text-lg font-extrabold">$45</p>
+              </div>
+            </article>
+
+            <article class="overflow-hidden rounded-2xl border border-black/10 bg-white">
+              <div class="aspect-square">
+                <img src="media/tent.jpg" alt="Ridge Tent 2P" class="h-full w-full object-cover" />
+              </div>
+              <div class="p-5">
+                <p class="text-xs text-muted">Camping</p>
+                <h3 class="mt-1 text-lg font-bold">Ridge Tent 2P</h3>
+                <p class="mt-2 text-sm leading-relaxed text-muted">
+                  A two-person dome tent for nights at the campsite.
+                </p>
+                <p class="mt-4 text-lg font-extrabold">$129</p>
+              </div>
+            </article>
+
+            <article class="overflow-hidden rounded-2xl border border-black/10 bg-white">
+              <div class="aspect-square">
+                <img src="media/sleeping-bag.jpg" alt="Summit Sleeping Bag" class="h-full w-full object-cover" />
+              </div>
+              <div class="p-5">
+                <p class="text-xs text-muted">Camping</p>
+                <h3 class="mt-1 text-lg font-bold">Summit Sleeping Bag</h3>
+                <p class="mt-2 text-sm leading-relaxed text-muted">
+                  A hooded sleeping bag to roll up and pack for camp.
+                </p>
+                <p class="mt-4 text-lg font-extrabold">$69</p>
+              </div>
+            </article>
+
+            <article class="overflow-hidden rounded-2xl border border-black/10 bg-white">
+              <div class="relative aspect-square">
+                <img src="media/headlamp.jpg" alt="Beam Headlamp" class="h-full w-full object-cover" />
+                <span class="absolute left-3 top-3 rounded-full bg-forest px-2.5 py-1 text-[11px] font-bold text-white">
+                  New
+                </span>
+              </div>
+              <div class="p-5">
+                <p class="text-xs text-muted">Accessories</p>
+                <h3 class="mt-1 text-lg font-bold">Beam Headlamp</h3>
+                <p class="mt-2 text-sm leading-relaxed text-muted">
+                  Hands-free light for pitching camp and finding your way after dark.
+                </p>
+                <p class="mt-4 text-lg font-extrabold">$25</p>
+              </div>
+            </article>
+
+            <article class="overflow-hidden rounded-2xl border border-black/10 bg-white">
+              <div class="aspect-square">
+                <img src="media/bottle.jpg" alt="Steel Bottle 750ml" class="h-full w-full object-cover" />
+              </div>
+              <div class="p-5">
+                <p class="text-xs text-muted">Accessories</p>
+                <h3 class="mt-1 text-lg font-bold">Steel Bottle 750ml</h3>
+                <p class="mt-2 text-sm leading-relaxed text-muted">
+                  A reusable steel bottle with a carry loop for easy transport.
+                </p>
+                <p class="mt-4 text-lg font-extrabold">$19</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Care guide -->
+      <section class="mt-16 grid overflow-hidden rounded-3xl border border-black/10 bg-white md:grid-cols-2">
+        <div class="flex flex-col justify-center bg-forest px-8 py-12 md:px-10">
+          <p class="text-xs font-bold uppercase tracking-wide text-sun">After the adventure</p>
+          <h2 class="mt-4 text-3xl font-black tracking-tight text-white md:text-4xl">Take care of your gear</h2>
+          <p class="mt-4 max-w-sm leading-relaxed text-white/90">
+            Give your equipment a little attention after each trip so it is ready for the next one.
+          </p>
+          <div class="mt-6">
+            <a
+              href="#catalog"
+              class="inline-block rounded-lg bg-sun px-5 py-3 text-sm font-bold text-forest hover:brightness-95"
+            >
+              Explore our gear
+            </a>
+          </div>
+        </div>
+        <div class="flex flex-col justify-center divide-y divide-black/10 px-8 py-6 md:px-9">
+          <div class="py-6">
+            <h3 class="font-bold">Follow the care label</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Check the manufacturer's instructions before washing or treating your backpack, tent, or sleeping bag.
+            </p>
+          </div>
+          <div class="py-6">
+            <h3 class="font-bold">Dry before storing</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Let damp equipment dry fully in a suitable ventilated space before packing it away.
+            </p>
+          </div>
+          <div class="py-6">
+            <h3 class="font-bold">Check for wear</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">
+              Look over straps, buckles, and zippers after each trip. Address damage before using the equipment again.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-20 bg-forest text-white">
+      <div class="mx-auto max-w-6xl px-6 pb-8 pt-12">
+        <div class="grid gap-10 md:grid-cols-[2fr_1fr_1fr]">
+          <div>
+            <p class="text-xl font-extrabold tracking-tight">GearUp</p>
+            <p class="mt-4 max-w-xs text-sm leading-relaxed text-white/80">
+              Find backpacks, camping essentials, and accessories for your next adventure outdoors.
+            </p>
+            <a
+              href="#catalog"
+              class="mt-6 inline-block rounded-lg bg-sun px-5 py-3 text-sm font-bold text-forest hover:brightness-95"
+            >
+              Explore our gear
+            </a>
+          </div>
+          <div>
+            <h3 class="font-bold">Explore</h3>
+            <ul class="mt-4 space-y-3 text-sm text-white/80">
+              <li><a href="#featured" class="hover:text-white">Featured backpack</a></li>
+              <li><a href="#catalog" class="hover:text-white">Gear catalog</a></li>
+              <li><a href="#catalog" class="hover:text-white">Gear care guide</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-bold">Categories</h3>
+            <ul class="mt-4 space-y-3 text-sm text-white/80">
+              <li><a href="#catalog" class="hover:text-white">Backpacks</a></li>
+              <li><a href="#catalog" class="hover:text-white">Camping equipment</a></li>
+              <li><a href="#catalog" class="hover:text-white">Trail accessories</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-10 flex items-center justify-between border-t border-white/15 pt-6 text-xs">
+          <p class="text-white/80">&copy; 2026 GearUp. All rights reserved.</p>
+          <a href="#top" class="font-bold text-sun">Back to top</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

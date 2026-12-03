@@ -1,0 +1,67 @@
+body {
+  overflow-x: hidden;
+  background-color: #05070a !important;
+}
+
+.bg-black {
+  background-color: #05070a !important;
+}
+
+.section-subtle {
+  background-color: #0d1117 !important;
+}
+
+.brand-bg,
+.btn-solid.theme-primary {
+  background-color: #007bff !important;
+  border-color: #007bff !important;
+  color: #ffffff !important;
+}
+
+.btn-solid.theme-primary:hover {
+  background-color: #0069d9 !important;
+  border-color: #0062cc !important;
+  color: #ffffff !important;
+}
+
+.hero-img {
+  max-height: 300px;
+}
+
+.trip-card-img {
+  height: 190px;
+}
+
+.featured-img {
+  max-height: 360px;
+}
+
+.custom-card {
+  background-color: #090c10 !important;
+  border: 1px solid #22272e !important;
+}
+
+.stat-box,
+.details-box {
+  background-color: #05070a;
+  border: 1px solid #22272e;
+}
+
+.custom-input {
+  background-color: #05070a !important;
+  border: 1px solid #22272e !important;
+  font-size: 0.8rem;
+}
+
+.custom-input::placeholder {
+  color: #6c757d;
+}
+
+.opacity-90 {
+  opacity: 0.9;
+}
+
+nav a,
+footer a {
+  color: #ffffff !important;
+}

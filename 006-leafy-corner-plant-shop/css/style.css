@@ -1,0 +1,309 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* start navbar */
+#nav {
+  background-color: #2f5d3a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#nav h1 {
+  padding: 10px 15px;
+}
+#nav div a {
+  text-decoration: none;
+  padding: 10px 15px;
+}
+
+#hero {
+  background-image: url(../media/task6_hero.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+}
+
+#sticker {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  transform: rotate(-5deg);
+  background-color: #ffd54f;
+  border: 2px dashed #333333;
+  padding: 10px 15px;
+  color: black;
+}
+
+#hero h1 {
+  margin: 10px;
+}
+
+/* end navbar */
+
+/* start FEATURED PLANTS */
+#plants {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card .badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #e53935;
+  color: #ffffff;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+#plants h1 {
+  color: black;
+  margin-top: 30px;
+}
+.all-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+  border: 1px solid #dddddd;
+  box-shadow: 0 0 20px 5px rgba(0, 0, 0, 0.2);
+  padding: 25px;
+  width: 220px;
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+}
+.card h3 {
+  color: black;
+  padding-top: 20px;
+  font-size: 20px;
+}
+.card h4 {
+  color: #2f5d3a;
+  font-size: 20px;
+}
+
+/* end FEATURED PLANTS */
+
+/* start about section */
+#about {
+  background-color: #cee1ce;
+  display: flex;
+  justify-content: center;
+  margin-block: 20px;
+  padding: 30px;
+  align-items: center;
+}
+#about img {
+  width: 250px;
+}
+#about .article h1 {
+  color: black;
+  margin: 10px 30px;
+}
+#about .article p {
+  color: black;
+  margin: 10px 30px;
+}
+/* end about section */
+
+/* start PLANT CARE GUIDE */
+#plantCare {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#plantCare h1 {
+  color: black;
+  margin-top: 20px;
+}
+
+#plantCare h3 {
+  color: black;
+  margin-bottom: 20px;
+}
+
+.guide-card {
+  display: flex;
+  align-items: center;
+  width: 1200px;
+  padding: 25px;
+  margin: 20px auto;
+  gap: 30px;
+  border-radius: 4px;
+  border: 1px solid #d7e5d7;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.guide-card:nth-of-type(2) {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+.guide-card:nth-last-of-type(odd) {
+  background-color: #f1f8f1;
+}
+.guide-card:nth-last-of-type(even) {
+  background-color: #fafafa;
+}
+.guide-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#plantCare img {
+  width: 220px;
+  height: 140px;
+  background-size: cover;
+}
+
+#plantCare div h2 {
+  color: #2f5d3a;
+}
+
+#plantCare div p {
+  color: black;
+}
+/* end PLANT CARE GUIDE */
+
+/* 7. QUICK CARE TIPS
+   #cee1ce  - Section background
+   #e8f5e9  - Odd articles background
+   #ffffff  - Even articles background
+   #cccccc  - Article borders */
+
+/* start quick tips */
+#tips {
+  background-color: #cee1ce;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+#tips h2 {
+  color: black;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.tips-container {
+  width: 90%;
+  margin: 0 auto;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tip-card {
+  padding: 20px 25px;
+  text-align: left;
+  border-bottom: 1px solid #cccccc;
+}
+
+.tip-card:last-child {
+  border-bottom: none;
+}
+
+.tip-card:nth-of-type(odd) {
+  background-color: #e8f5e9;
+}
+
+.tip-card:nth-of-type(even) {
+  background-color: #ffffff;
+}
+
+.tip-card h3 {
+  color: black;
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.tip-card p {
+  color: black;
+  margin: 0;
+  font-size: 14px;
+}
+/* end quick tips */
+
+/* start NEWSLETTER */
+#newsletter {
+  background-color: #fafafa;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#newsletter h2 {
+  color: black;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.newsletter-form {
+  width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.newsletter-form label {
+  color: black;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.newsletter-form input,
+.newsletter-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 16px;
+  border: 1px solid #aaaaaa;
+  border-radius: 2px;
+  box-sizing: border-box;
+  font-family: inherit;
+  background-color: #ffffff;
+}
+
+.newsletter-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2f5d3a;
+  color: #ffffff;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+/* end NEWSLETTER */
+
+/* start footer */
+
+footer {
+  background-color: #222222;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer p {
+  color: #ffffff;
+  margin: 0;
+  font-size: 14px;
+}
+/* start footer */

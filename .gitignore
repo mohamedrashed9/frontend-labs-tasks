@@ -1,0 +1,5 @@
+*.rar
+
+.vercel
+.env*
+.claude

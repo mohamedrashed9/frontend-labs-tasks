@@ -1,0 +1,717 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fffaf3;
+  color: #4a3426;
+  font-family: Arial, sans-serif;
+}
+
+/* ========================================
+   2. Navbar
+======================================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #8b4513;
+  color: #ffffff;
+  padding: 16px 50px;
+}
+
+.header .logo h1 {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.links a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0 10px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.links a:hover {
+  opacity: 0.8;
+}
+
+/* ========================================
+   3. Hero Section
+======================================== */
+#hero {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 60px 40px;
+  color: #4a3426;
+  background-color: #fff0e0;
+}
+
+#hero::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  width: 65px;
+  height: 65px;
+  background-color: #ff8fa3;
+  opacity: 0.4;
+  border-radius: 50%;
+}
+
+.hero-content {
+  max-width: 480px;
+}
+
+.badge {
+  background-color: #8b4513;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 18px;
+}
+
+.hero-content h1 {
+  color: #4a3426;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 16px 0;
+  animation: slide-up 1s ease-out forwards;
+}
+
+.hero-content p {
+  color: #4a3426;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ff8fa3;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 12px 28px;
+  border-radius: 25px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+  animation: slide-up 1s ease-out forwards;
+}
+
+.btn:hover {
+  background-color: #f0768c;
+  transform: translateY(-2px);
+}
+
+.hero-image img {
+  width: 360px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  display: block;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ========================================
+   4. Categories Section
+======================================== */
+#categories {
+  background-color: #fffaf3;
+  padding: 55px 20px 45px;
+}
+
+#categories h2 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #4a3426;
+  margin-bottom: 35px;
+  text-transform: uppercase;
+}
+
+.categories-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.cat-img-wrapper {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.25s ease;
+}
+
+.cat-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.category-item:hover {
+  transform: translateY(-4px);
+}
+
+.category-item:hover .cat-img-wrapper {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+}
+
+.category-item h3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #4a3426;
+  margin-top: 14px;
+}
+
+/* ========================================
+   5. Products Section
+======================================== */
+#products {
+  background-color: #ffffff;
+  padding: 60px 20px 70px;
+}
+
+#products h2 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #4a3426;
+  margin-bottom: 35px;
+  text-transform: uppercase;
+}
+
+.products-grid {
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.22);
+}
+
+.product-card:nth-child(odd) {
+  background-color: #fff0e0;
+}
+
+.product-card:nth-child(even) {
+  background-color: #ffe4ec;
+}
+
+.card-image {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #e53935;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.card-info {
+  padding: 16px 18px 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-info h3 {
+  font-size: 15px;
+  font-weight: bold;
+  color: #4a3426;
+  margin-bottom: 6px;
+}
+
+.card-info p {
+  font-size: 12px;
+  color: #5a4232;
+  margin-bottom: 10px;
+  flex-grow: 1;
+}
+
+.card-info .price {
+  font-size: 15px;
+  font-weight: bold;
+  color: #8b4513;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.card-btn {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: #ff8fa3;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 7px 18px;
+  border-radius: 25px;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.card-btn:hover {
+  background-color: #f0768c;
+  transform: translateY(-1px);
+}
+
+/* ========================================
+   6. Special Offer Section
+======================================== */
+#offer {
+  background-color: #ffd6e0;
+  padding: 50px 20px;
+}
+
+.offer-box {
+  background-color: #ffffff;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 35px 30px;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.offer-box h2 {
+  font-size: 17px;
+  font-weight: 800;
+  color: #4a3426;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+}
+
+.offer-box p {
+  font-size: 12px;
+  color: #5a4232;
+  margin-bottom: 20px;
+}
+
+.offer-btn {
+  display: inline-block;
+  background-color: #ff8fa3;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 8px 24px;
+  border-radius: 25px;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.offer-btn:hover {
+  background-color: #f0768c;
+  transform: translateY(-2px);
+}
+
+/* ========================================
+   7. About / Features Section
+======================================== */
+#about {
+  background-color: #fffaf3;
+  padding: 60px 20px;
+}
+
+#about h2 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #4a3426;
+  margin-bottom: 35px;
+  text-transform: uppercase;
+}
+
+.features-container {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.feature-card {
+  flex: 1;
+  background-color: #ffffff;
+  border: 2px solid #f0d9c0;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 28px 20px;
+  text-align: center;
+  color: #4a3426;
+  transition: transform 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+}
+
+.feature-card h3 {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.feature-highlight {
+  background-color: #8b4513;
+  color: #ffffff;
+  border: 2px solid #8b4513;
+}
+
+.feature-highlight h3,
+.feature-highlight p {
+  color: #ffffff;
+}
+
+/* ========================================
+   8. Reviews Section
+======================================== */
+#reviews {
+  background-color: #ffffff;
+  padding: 60px 20px;
+}
+
+#reviews h2 {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #4a3426;
+  margin-bottom: 35px;
+  text-transform: uppercase;
+}
+
+.reviews-container {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.review-card {
+  flex: 1;
+  background-color: #fffaf3;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-mark {
+  font-size: 32px;
+  color: #ff8fa3;
+  line-height: 1;
+  font-family: Georgia, serif;
+  margin-bottom: 6px;
+}
+
+.review-text {
+  font-size: 13px;
+  color: #4a3426;
+  margin-bottom: 14px;
+  flex-grow: 1;
+  line-height: 1.4;
+}
+
+.stars {
+  color: #f5a623;
+  font-size: 14px;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.author {
+  font-size: 12px;
+  font-weight: bold;
+  color: #4a3426;
+}
+
+/* ========================================
+   9. Newsletter Section
+======================================== */
+#newsletter {
+  background-color: #f3e0cc;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#newsletter h2 {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #4a3426;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  max-width: 450px;
+  margin: 0 auto 12px;
+}
+
+.newsletter-form input {
+  background-color: #ffffff;
+  border: 1.5px solid #8b4513;
+  border-radius: 25px;
+  padding: 9px 20px;
+  font-size: 12px;
+  color: #4a3426;
+  outline: none;
+  width: 240px;
+}
+
+.newsletter-form input::placeholder {
+  color: #999999;
+}
+
+.newsletter-form button {
+  background-color: #8b4513;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  padding: 9px 22px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.newsletter-form button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.newsletter-note {
+  font-size: 11px;
+  color: #6d5b50;
+}
+
+/* ========================================
+   10. Footer
+======================================== */
+footer#contact {
+  background-color: #3b2314;
+  color: #ffffff;
+  padding: 45px 50px 20px;
+}
+
+.footer-container {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.footer-col h4 {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.footer-col p {
+  font-size: 12px;
+  color: #ffffff;
+  line-height: 1.7;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links a:hover {
+  opacity: 0.8;
+}
+
+.footer-bottom {
+  max-width: 950px;
+  margin: 30px auto 0;
+  padding-top: 16px;
+  border-top: 1px solid #6f4a30;
+  text-align: center;
+}
+
+.footer-bottom p {
+  font-size: 11px;
+  color: #ffffff;
+}
+
+/* ========================================
+   12. Responsive Design
+======================================== */
+@media (max-width: 991px) {
+  .header {
+    padding: 16px 25px;
+  }
+
+  #hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 35px;
+    padding: 60px 20px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-image img {
+    max-width: 100%;
+    width: 320px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .categories-container {
+    gap: 40px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .features-container {
+    flex-direction: column;
+  }
+
+  .reviews-container {
+    flex-direction: column;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 676px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .categories-container {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+    max-width: 280px;
+  }
+}

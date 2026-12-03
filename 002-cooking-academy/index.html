@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Maple Leaf Cooking Academy: Italian Cuisine Basics</title>
+  </head>
+  <body>
+    <!-- Introduction -->
+    <div>
+      <h1>Italian Cuisine Basics</h1>
+      <h2>Beginner Level – 6-Week Evening Course</h2>
+      <p>
+        Discover the fundamentals of Italian home cooking, from fresh pasta dough to classic sauces and regional
+        specialties. Over six weeks, you'll build confidence in the kitchen through hands-on, guided practice with
+        experienced chefs.
+      </p>
+    </div>
+    <hr />
+    <!-- image of the dish/class-->
+    <div>
+      <img src="media/task2.jpeg" alt="image of the dish" width="300px" />
+    </div>
+    <hr />
+
+    <!-- iframe group -->
+    <div>
+      <h1>Find Our Academy</h1>
+      <p>Visit us at our downtown culinary studio:</p>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d109180.12447430688!2d29.872485506334947!3d31.22408458361019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f5c49126710fd3%3A0xb4e0cda629ee6bb9!2sAlexandria%2C%20Alexandria%20Governorate!5e0!3m2!1sen!2seg!4v1789262116742!5m2!1sen!2seg"
+        width="400"
+        height="300"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+      ></iframe>
+      <h1>Watch a Class Preview</h1>
+      <p>See what a typical session looks like:</p>
+      <iframe
+        width="400"
+        height="300"
+        src="https://www.youtube.com/embed/UePfWzAUYng?si=xIwzF84Sg8NdwN-y"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <h1>Learn More About Italian Cuisine</h1>
+      <p>Read background on the cuisine style covered in this course:</p>
+      <iframe src="https://www.wikipedia.org" width="400" height="300">/</iframe>
+    </div>
+    <hr />
+
+    <!-- list -->
+    <div>
+      <h3>What You'll Learn</h3>
+      <ol type="a" start="1">
+        <li>How to make fresh pasta dough from scratch</li>
+        <li>Classic Italian sauces (marinara, alfredo, pesto)</li>
+        <li>Knife skills for vegetables and herbs</li>
+        <li>Plating and presentation basics</li>
+      </ol>
+      <h3>What's Included</h3>
+      <ul type="square">
+        <li>Recipe booklet</li>
+        <li>Personal apron</li>
+        <li>All ingredients for in-class cooking</li>
+      </ul>
+    </div>
+    <hr />
+
+    <!-- table -->
+    <table border="1" width="100%">
+      <caption><h3>Class Schedule</h3></caption>
+
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Time Slot</th>
+          <th>Instructor</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Monday</td>
+          <td>6:00 PM – 9:00 PM</td>
+          <td rowspan="2">Chef Marco Rossi</td>
+        </tr>
+
+        <tr>
+          <td>Wednesday</td>
+          <td>6:00 PM – 9:00 PM</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td>Saturday</td>
+          <th colspan="2">Fully Booked</th>
+        </tr>
+      </tfoot>
+    </table>
+    <hr />
+
+    <!-- Form -->
+    <form action="" target="_blank" method="get">
+      <fields>
+        <legend>Enroll Now</legend>
+
+        <!-- First Name -->
+        <label>First Name</label>
+        <br />
+        <input type="text" name="firstname" placeholder="Your first name" required />
+        <br />
+        <br />
+
+        <!-- Last Name -->
+        <label>Last Name</label>
+        <br />
+        <input type="text" name="lastname" placeholder="Your last name" maxlength="25" required />
+        <br />
+        <br />
+
+        <!-- email -->
+        <label>Email</label>
+        <br />
+        <input type="email" name="email" placeholder="you@example.com" />
+        <br />
+        <br />
+
+        <!-- Phone Number -->
+        <label>Phone Number</label>
+        <br />
+        <input type="tel" max="11" min="1" name="phonenumber" required />
+        <br />
+        <br />
+
+        <!-- food blog / social profile -->
+        <label>Food Blog / Social Profile (optional):</label>
+        <br />
+        <input type="url" name="phonenumber" placeholde="https://example.com" />
+        <br />
+        <br />
+
+        <!-- preferred class start date -->
+        <label>Preferred Class Start Date:</label>
+        <br />
+        <input type="date" name="date" />
+        <br />
+        <br />
+
+        <!-- number of people enrolling -->
+        <label>Number of People Enrolling</label>
+        <br />
+        <input type="number" name="number" min="1" max="10" value="1" />
+
+        <br />
+        <br />
+
+        <!-- select -->
+        <select>
+          <optgroup label="Savory Courses">
+            <option selected>Italian Cuisine Basics</option>
+            <option>Knife Skills for Beginners</option>
+          </optgroup>
+
+          <optgroup label="Baking & Pastry Courses">
+            <option>Pastry Fundamentals</option>
+            <option>Artisan Bread Making</option>
+          </optgroup>
+        </select>
+        <br />
+        <br />
+
+        <!-- datalist -->
+        <label>Italian Dish You Most Want to Master</label>
+        <br />
+        <input name="datalist" type="text" list="datalist" placeholder="Type in your # dish (eg." />
+        <datalist>
+          <option>Handmade Tagliatelle al Ragù</option>
+          <option>Classic Spaghetti alla Carbonara</option>
+          <option>Fresh Ricotta & Spinach Ravioli</option>
+        </datalist>
+        <br />
+        <br />
+
+        <!-- range -->
+        <label>Spice Tolerance level(1-10)</label>
+        <br />
+        <input type="range" min="3" max="30" step="3" />
+        <br />
+        <br />
+
+        <!-- radio -->
+        <label>skill level</label><br>
+        <input type="radio" name="skill level" value="Beginner" checked/>
+        <label>Beginner</label>
+        <br>
+
+        <input type="radio" name="skill level" value="Intermediate"/>
+        <label>Intermediate</label>
+        <br>
+
+        <input type="radio" name="skill level" value="Advanced"/>
+        <label>Advanced</label>
+        <br>
+
+
+        <!-- checkbox group: kitchen equipment needed - first input "checked" -->
+        <label>kitchen equipment needed</label><br>
+        <input type="checkbox" name="equipment needed" value="Apron" checked/>
+        <label>Apron</label>
+        <br>
+
+        <input type="checkbox" name="equipment needed" value="Chef's Knife Set"/>
+        <label>Chef's Knife Set</label>
+        <br>
+
+        <input type="checkbox" name="equipment needed" value="Cutting Board"/>
+        <label>Cutting Board</label>
+        <br>
+        <br />
+
+
+
+        <!-- file input: upload a photo of a dish (optional) -->
+        <label>Upload a photo of a dish (optional)</label><br>
+        <input type="file"
+        name="file"
+        />
+        <br>
+        <br />
+
+
+        <!-- textarea: allergies or dietary restrictions (rows, cols, placeholder) -->
+        <label>Allergies or dietary restrictions</label><br>
+        <textarea rows="5" cols="50" placeholder="Give any allergies or restrictions"></textarea> 
+        <br>
+        <br />
+
+
+        <!-- Enrollment ID -->
+        <label>Enrollment ID</label><br>
+        <input
+        type="text"
+        name="id"
+        value="ENR-000000"
+        disabled/>
+        <br>
+        <br>
+
+        <!-- button type="submit": Enroll Now -->
+        <input type="submit"
+        value="Enroll Now"/>
+
+        <input type="reset"
+        value="Clear Form"/>
+
+        <!-- button type="reset": Clear Form -->
+      </fieldset>
+    </form>
+    <hr />
+
+    <!-- - p containing an <a> link to the full course catalog / contact page
+    - Must open in a new tab (target="_blank") -->
+    <a href="https://www.google.com/" target="_blank">View our fall course catalog</a>
+  </body>
+</html>

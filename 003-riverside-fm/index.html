@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Riverside FM: The Local Scoop – Episode 12</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Hero -->
+    <div class="demo">
+      <h1>The Local Scoop</h1>
+      <h2>Episode 12: Small Businesses, Big Stories</h2>
+    </div>
+    <hr />
+
+    <!-- Audio -->
+    <div>
+      <h1>Listen to the Episode</h1>
+      <h2>Catch this week's full episode below, featuring our chat with local bakery owner Amina Farouk.</h2>
+      <audio controls muted loop>
+        <source src="media/task3.mp3" />
+      </audio>
+    </div>
+
+    <!-- Video -->
+    <div>
+      <video controls poster="media/task3-2.jpg" preload="auto">
+        <source src="media/task3.mp4" />
+      </video>
+    </div>
+    <hr />
+
+    <!-- Show Notes -->
+    <div class="notes">
+      <h2>Show Notes</h2>
+      <p>
+        Guest:
+        <strong>Amina Farouk</strong>
+        , Riverside Bakery. Quote:
+        <mark>"Start small, stay consistent."</mark>
+      </p>
+      <p>
+        Citations: Farmers market on
+        <del>Sundays only</del>
+        ,<u> every Sunday, 9am-1pm</u>.
+      </p>
+      <p>Street-fair details <sup>1</sup> coming soon.</p>
+      <small>Guest opinions are their own.</س>
+      <p><sup>1</sup>Dates pending city approval.</p>
+    </div>
+    <hr />
+
+    <!-- Studio / Station -->
+    <div>
+      <h2>Visit Our Studio</h2>
+      <h6>Riverside FM broadcasts live from our downtown studio.</h6>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110608.61857077065!2d30.86024231639151!3d29.964501661292893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145855e126df199d%3A0x24a6cf9d2fda5678!2s6th%20of%20October%20City%2C%20Giza%20Governorate!5e0!3m2!1sen!2seg!4v1789912188231!5m2!1sen!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <hr />
+
+    <!-- 6. Get In Touch Form -->
+    <!-- TODO: build a form with a sensible mix of fields, including:
+    - a couple of other fields that make sense (name, email)
+    - a text input paired with a <datalist> (e.g. favorite topic suggestions)
+    - a group of radio buttons (e.g. how they heard about the show)
+    - textarea for user to keep his message
+    - TWO submit buttons: one default, one using formaction (+ formmethod)
+    pointing somewhere different. -->
+
+    <!-- form -->
+    <form class="form" action="about.html" method="get" target="_self">
+      <h2>Get In Touch</h2>
+      <fieldset>
+        <legend>Send Us a Question or Subscribe</legend>
+        <label for="name">Name:</label><br>
+        <input type="text" name="name" id="name" placeholder="Your name" />
+        <br>
+        <br>
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" id="email" placeholder="you@example.com" />
+        <br>
+        <br>
+        <label>favorite Topic:</label><br>
+        <input type="text" name="ftopic" list="fav"/>
+        <datalist id="fav">
+          <option>Technology</option>
+          <option>Business</option>
+          <option>Culture</option>
+        </datalist>
+        <br>
+        <br>
+        <label>How did you hear about us?</label><br>
+        <input type="radio" name="radio" value="Radio" /><label>Radio</label>
+        <input type="radio" name="radio" value="Social Media" /><label>Social Media</label>
+        <input type="radio" name="radio" value="Friend" /><label>Friend</label>
+        <br>
+        <br>
+        <label>Your Message:</label><br>
+        <textarea name="textarea" placeholder="Type your question or comment here..." rows="5" cols="40" maxlength="200" minlength="10"></textarea>
+        <br>
+        <br>
+        <input type="submit" formaction="about.html" formmethod="get" formtarget="_blank" value="Send Question"/>
+        <input type="submit" value="Subscribe to Newsletter"/>
+      </fieldset>
+    </form>
+  </body>
+</html>
