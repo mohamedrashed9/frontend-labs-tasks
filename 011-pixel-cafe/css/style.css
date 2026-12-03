@@ -150,6 +150,7 @@ button {
 
 .logo {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   gap: 6px;
   font-weight: 700;
@@ -169,8 +170,18 @@ button {
 }
 
 .greeting {
+  min-width: 0;
   font-weight: 600;
   font-size: 15px;
+  white-space: nowrap;
+}
+
+.greeting__name {
+  display: inline-block;
+  vertical-align: bottom;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
 }
 
 /* Hero */
@@ -519,7 +530,27 @@ button {
     grid-template-columns: 1fr;
   }
 
+  .header__user {
+    min-width: 0;
+    gap: 8px;
+  }
+
   .greeting {
+    font-size: 14px;
+  }
+
+  .greeting__name {
+    max-width: 90px;
+  }
+
+  #setNameBtn {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+  }
+
+  .btn__label {
     display: none;
   }
 }
