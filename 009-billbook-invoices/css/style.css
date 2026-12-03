@@ -458,12 +458,23 @@ body {
 
 @media (max-width: 991.98px) {
   .side-nav.flex-column {
-    flex-direction: row !important;
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
   }
 
-  .side-nav .nav-link {
+  .brand {
+    margin-bottom: 12px;
+  }
+
+  .stats {
+    --bs-gutter-y: 12px;
+  }
+
+  .tabs {
+    scrollbar-width: none;
+  }
+
+  .tab {
     flex-shrink: 0;
   }
 
@@ -485,6 +496,29 @@ body {
     margin: 0;
     border-radius: 0;
     border: 0;
+  }
+
+  .sidebar {
+    padding: 16px 12px;
+  }
+
+  .side-nav.flex-column {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .side-nav .nav-link {
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    padding: 8px 4px;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .tab {
+    flex: 1 0 auto;
+    padding: 8px 10px;
+    font-size: 11px;
   }
 
   .head-actions {
