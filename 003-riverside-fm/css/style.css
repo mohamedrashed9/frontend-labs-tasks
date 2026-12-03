@@ -12,3 +12,27 @@
   background-color: #155e77;
   color: white;
 }
+
+img,
+video,
+audio,
+iframe,
+input,
+textarea {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+video {
+  height: auto;
+}
+
+fieldset {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .demo {
+    height: 240px;
+  }
+}

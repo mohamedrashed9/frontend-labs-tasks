@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Riverside FM: The Local Scoop – Episode 12</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
@@ -45,7 +46,7 @@
         ,<u> every Sunday, 9am-1pm</u>.
       </p>
       <p>Street-fair details <sup>1</sup> coming soon.</p>
-      <small>Guest opinions are their own.</س>
+      <small>Guest opinions are their own.</small>
       <p><sup>1</sup>Dates pending city approval.</p>
     </div>
     <hr />
@@ -80,8 +81,8 @@
         <input type="email" name="email" id="email" placeholder="you@example.com" />
         <br>
         <br>
-        <label>favorite Topic:</label><br>
-        <input type="text" name="ftopic" list="fav"/>
+        <label for="ftopic">Favorite Topic:</label><br>
+        <input type="text" name="ftopic" id="ftopic" list="fav"/>
         <datalist id="fav">
           <option>Technology</option>
           <option>Business</option>
@@ -90,13 +91,13 @@
         <br>
         <br>
         <label>How did you hear about us?</label><br>
-        <input type="radio" name="radio" value="Radio" /><label>Radio</label>
-        <input type="radio" name="radio" value="Social Media" /><label>Social Media</label>
-        <input type="radio" name="radio" value="Friend" /><label>Friend</label>
+        <input type="radio" name="radio" value="Radio" id="h-radio" /><label for="h-radio">Radio</label>
+        <input type="radio" name="radio" value="Social Media" id="h-social" /><label for="h-social">Social Media</label>
+        <input type="radio" name="radio" value="Friend" id="h-friend" /><label for="h-friend">Friend</label>
         <br>
         <br>
-        <label>Your Message:</label><br>
-        <textarea name="textarea" placeholder="Type your question or comment here..." rows="5" cols="40" maxlength="200" minlength="10"></textarea>
+        <label for="message">Your Message:</label><br>
+        <textarea name="message" id="message" placeholder="Type your question or comment here..." rows="5" cols="40" maxlength="200" minlength="10"></textarea>
         <br>
         <br>
         <input type="submit" formaction="about.html" formmethod="get" formtarget="_blank" value="Send Question"/>

@@ -455,3 +455,50 @@ body {
     min-width: 860px;
   }
 }
+
+@media (max-width: 991.98px) {
+  .side-nav.flex-column {
+    flex-direction: row !important;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .side-nav .nav-link {
+    flex-shrink: 0;
+  }
+
+  .promo {
+    display: none;
+  }
+
+  .search-box {
+    min-width: 0;
+  }
+
+  .btn-new {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .app {
+    margin: 0;
+    border-radius: 0;
+    border: 0;
+  }
+
+  .head-actions {
+    flex-wrap: wrap;
+  }
+
+  .search-box,
+  .btn-new {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .pager {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}

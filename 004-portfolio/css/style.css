@@ -1,6 +1,7 @@
 * {
-  margin: 0%;
-  padding: 0%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
@@ -29,14 +30,14 @@ body {
 /* Hero  */
 
 #hero {
-  height: 350px;
+  min-height: 350px;
   background-image: url(../media/task4-heading.jpg);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
   background-attachment: fixed;
   text-align: center;
-  padding-top: 100px;
+  padding: 100px 20px 40px;
   color: white;
 }
 
@@ -105,11 +106,12 @@ body {
 }
 
 #projects .card img {
-  width: 150px;
+  width: 100%;
   height: 110px;
+  object-fit: cover;
 }
 
-/* Conatct Me */
+/* Contact Me */
 
 #contact {
   padding: 30px;
@@ -117,25 +119,30 @@ body {
 }
 
 #contact form {
-  width: 400px;
+  max-width: 400px;
 }
 #contact label {
   display: block;
   padding-top: 10px;
 }
 #contact input {
-  width: 400px;
-  height: 20px;
+  width: 100%;
+  height: 32px;
+  padding: 0 8px;
 }
 #contact textarea {
-  width: 400px;
+  width: 100%;
   height: 100px;
+  padding: 8px;
 }
 
 #contact .submit {
   border: 2px solid black;
   text-decoration: underline;
-  width: 30%;
+  width: auto;
+  min-width: 30%;
+  padding: 0 16px;
+  margin-top: 12px;
   height: 40px;
   background-color: transparent;
   font-family: cursive;
@@ -160,5 +167,46 @@ footer {
   text-align: center;
   background-color: #222222;
   padding: 20px;
-  color: #ffffffff;
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .header-home nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-home nav a,
+  #nav {
+    margin-left: 0;
+    padding: 12px 8px;
+    font-size: 14px;
+  }
+
+  #hero {
+    min-height: 300px;
+    padding-top: 70px;
+    background-attachment: scroll;
+  }
+
+  #hero h2 {
+    font-size: 30px;
+  }
+
+  #about,
+  #projects,
+  #contact {
+    padding: 20px;
+  }
+
+  #projects .card {
+    display: block;
+    width: auto;
+    margin: 16px 0;
+  }
+
+  #projects .card img {
+    height: 180px;
+  }
 }

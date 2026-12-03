@@ -2,7 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Maple Leaf Cooking Academy: Italian Cuisine Basics</title>
+    <style>
+      img,
+      iframe,
+      video,
+      textarea,
+      input:not([type="radio"], [type="checkbox"]),
+      select {
+        max-width: 100%;
+        box-sizing: border-box;
+      }
+
+      img {
+        height: auto;
+      }
+
+      fieldset {
+        min-width: 0;
+      }
+    </style>
   </head>
   <body>
     <!-- Introduction -->
@@ -18,7 +38,7 @@
     <hr />
     <!-- image of the dish/class-->
     <div>
-      <img src="media/task2.jpeg" alt="image of the dish" width="300px" />
+      <img src="media/task2.jpeg" alt="image of the dish" width="300" />
     </div>
     <hr />
 
@@ -49,7 +69,7 @@
       ></iframe>
       <h1>Learn More About Italian Cuisine</h1>
       <p>Read background on the cuisine style covered in this course:</p>
-      <iframe src="https://www.wikipedia.org" width="400" height="300">/</iframe>
+      <iframe src="https://en.wikipedia.org/wiki/Italian_cuisine" title="Italian cuisine on Wikipedia" width="400" height="300"></iframe>
     </div>
     <hr />
 
@@ -107,7 +127,7 @@
 
     <!-- Form -->
     <form action="" target="_blank" method="get">
-      <fields>
+      <fieldset>
         <legend>Enroll Now</legend>
 
         <!-- First Name -->
@@ -134,14 +154,14 @@
         <!-- Phone Number -->
         <label>Phone Number</label>
         <br />
-        <input type="tel" max="11" min="1" name="phonenumber" required />
+        <input type="tel" name="phonenumber" maxlength="11" pattern="[0-9]{11}" placeholder="01xxxxxxxxx" required />
         <br />
         <br />
 
         <!-- food blog / social profile -->
         <label>Food Blog / Social Profile (optional):</label>
         <br />
-        <input type="url" name="phonenumber" placeholde="https://example.com" />
+        <input type="url" name="profile" placeholder="https://example.com" />
         <br />
         <br />
 
@@ -161,7 +181,7 @@
         <br />
 
         <!-- select -->
-        <select>
+        <select name="course">
           <optgroup label="Savory Courses">
             <option selected>Italian Cuisine Basics</option>
             <option>Knife Skills for Beginners</option>
@@ -178,8 +198,8 @@
         <!-- datalist -->
         <label>Italian Dish You Most Want to Master</label>
         <br />
-        <input name="datalist" type="text" list="datalist" placeholder="Type in your # dish (eg." />
-        <datalist>
+        <input name="datalist" type="text" list="datalist" placeholder="e.g. Carbonara" />
+        <datalist id="datalist">
           <option>Handmade Tagliatelle al Ragù</option>
           <option>Classic Spaghetti alla Carbonara</option>
           <option>Fresh Ricotta & Spinach Ravioli</option>
@@ -190,7 +210,7 @@
         <!-- range -->
         <label>Spice Tolerance level(1-10)</label>
         <br />
-        <input type="range" min="3" max="30" step="3" />
+        <input type="range" name="spice" min="1" max="10" step="1" />
         <br />
         <br />
 
@@ -237,7 +257,7 @@
 
         <!-- textarea: allergies or dietary restrictions (rows, cols, placeholder) -->
         <label>Allergies or dietary restrictions</label><br>
-        <textarea rows="5" cols="50" placeholder="Give any allergies or restrictions"></textarea> 
+        <textarea name="allergies" rows="5" cols="50" placeholder="Give any allergies or restrictions"></textarea> 
         <br>
         <br />
 

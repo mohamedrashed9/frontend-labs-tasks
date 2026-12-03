@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>GreenDesk Co-working Space</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
@@ -10,12 +11,12 @@
     <header class="site-header">
       <div class="logo">GREENDESK</div>
       <nav>
-        <uo>
+        <ul>
           <li><a href="#amenities">Amenities</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#workspace">Workspace</a></li>
           <li><a href="#contact">Book a Tour</a></li>
-        </uo>
+        </ul>
       </nav>
     </header>
     <!-- End Header -->
@@ -99,17 +100,17 @@
       <section id="contact">
         <h2>Book a Tour</h2>
         <form>
-          <label>Name:</label>
-          <input type="text" />
+          <label for="tour-name">Name:</label>
+          <input type="text" id="tour-name" name="name" />
 
-          <label>Email:</label>
-          <input type="email" />
+          <label for="tour-email">Email:</label>
+          <input type="email" id="tour-email" name="email" />
 
-          <label>Preferred Date:</label>
-          <input type="date" />
+          <label for="tour-date">Preferred Date:</label>
+          <input type="date" id="tour-date" name="date" />
 
-          <label>Message:</label>
-          <textarea></textarea>
+          <label for="tour-message">Message:</label>
+          <textarea id="tour-message" name="message"></textarea>
 
           <button type="submit">Request Tour</button>
         </form>
