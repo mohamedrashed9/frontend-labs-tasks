@@ -340,17 +340,29 @@ button {
 .order-item__qty {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
+}
+
+.order-item__qty strong {
+  min-width: 2ch;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
 }
 
 .qty-btn {
-  width: 24px;
-  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  padding: 0;
   border: none;
   border-radius: 50%;
   background: var(--color-soft);
   color: var(--color-dark);
   font-size: 11px;
+  line-height: 1;
 }
 
 .qty-btn:hover {
