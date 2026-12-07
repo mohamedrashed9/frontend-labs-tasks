@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chirp – Say it short</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+
+        --color-ink: #14122b;
+        --color-grape: #5b3df5;
+        --color-aqua: #38bdf8;
+        --color-mint: #059669;
+        --color-coral: #e11d48;
+        --color-snow: #f4f5fb;
+        --color-cloud: #ffffff;
+        --color-mist: #6b7280;
+      }
+    </style>
+  </head>
+
+  <body class="flex min-h-screen flex-col bg-snow font-sans text-ink">
+    <header class="sticky top-0 z-10 border-b border-ink/10 bg-cloud">
+      <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
+        <a href="#" class="flex items-center gap-2 text-2xl font-extrabold text-grape">
+          <i class="fa-solid fa-dove"></i>
+          <span>Chirp</span>
+        </a>
+
+        <div class="flex items-center gap-3">
+          <span class="hidden font-semibold sm:inline">Hi, <span id="greeting-name">Guest</span>!</span>
+          <button
+            type="button"
+            data-action="create-post"
+            class="flex items-center gap-2 rounded-full bg-grape px-4 py-2 font-bold text-cloud transition hover:bg-grape/90"
+          >
+            <i class="fa-solid fa-feather-pointed"></i>
+            <span>Write a post</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto grid w-full max-w-5xl flex-1 gap-4 px-4 py-6 md:grid-cols-[1fr_2fr]">
+      <aside class="flex flex-col gap-4 md:self-start">
+        <section class="overflow-hidden rounded-2xl bg-cloud shadow-sm">
+          <img src="images/banner.svg" alt="" class="h-24 w-full object-cover" />
+          <div class="px-4 pb-4">
+            <div
+              id="profile-initials"
+              class="relative -mt-10 flex h-20 w-20 items-center justify-center rounded-full border-4 border-cloud bg-grape text-3xl font-extrabold text-cloud"
+            >
+              GU
+            </div>
+            <h2 id="profile-name" class="mt-3 text-xl font-extrabold">Guest User</h2>
+            <p id="profile-username" class="text-mist">@guest</p>
+            <p class="mt-3 text-sm"><span id="post-count" class="font-bold">2</span> posts</p>
+
+            <div class="mt-4 flex flex-col gap-2">
+              <button
+                type="button"
+                id="edit-name-btn"
+                class="flex items-center justify-center gap-2 rounded-full bg-snow py-2 font-semibold transition hover:bg-ink/10"
+              >
+                <i class="fa-solid fa-pen-to-square"></i>
+                <span>Edit name</span>
+              </button>
+              <button
+                type="button"
+                id="set-username-btn"
+                class="flex items-center justify-center gap-2 rounded-full bg-snow py-2 font-semibold transition hover:bg-ink/10"
+              >
+                <i class="fa-solid fa-at"></i>
+                <span>Set username</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="rounded-2xl bg-cloud p-4 shadow-sm">
+          <h3 class="flex items-center gap-2 font-extrabold">
+            <i class="fa-solid fa-envelope text-grape"></i>
+            <span>Email Checker</span>
+          </h3>
+          <p class="mt-1 text-sm text-mist">Type an email and see if it looks valid.</p>
+          <button
+            type="button"
+            id="check-email-btn"
+            class="mt-3 w-full rounded-full bg-grape py-2 font-bold text-cloud transition hover:bg-grape/90"
+          >
+            Check an email
+          </button>
+          <p id="email-result" class="mt-3 text-sm font-semibold empty:hidden" aria-live="polite"></p>
+        </section>
+      </aside>
+
+      <section class="flex flex-col gap-4">
+        <div class="rounded-2xl bg-cloud p-4 shadow-sm">
+          <button
+            type="button"
+            data-action="create-post"
+            class="w-full rounded-full bg-snow px-4 py-3 text-left text-mist transition hover:bg-ink/10"
+          >
+            What's happening?
+          </button>
+        </div>
+
+        <div id="feed" class="flex flex-col gap-4">
+          <article class="flex gap-3 rounded-2xl bg-cloud p-4 shadow-sm">
+            <img src="images/avatar-1.svg" alt="Mia Carter" class="h-12 w-12 shrink-0 rounded-full" />
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">
+                Mia Carter <span class="font-normal text-mist">@mia_codes · 2h</span>
+              </p>
+              <p class="mt-1">Just finished my first JavaScript function!</p>
+              <img src="images/post-image.svg" alt="A laptop showing colorful code" class="mt-3 w-full rounded-xl" />
+            </div>
+          </article>
+
+          <article class="flex gap-3 rounded-2xl bg-cloud p-4 shadow-sm">
+            <img src="images/avatar-2.svg" alt="Leo Park" class="h-12 w-12 shrink-0 rounded-full" />
+            <div class="min-w-0 flex-1">
+              <p class="font-bold">
+                Leo Park <span class="font-normal text-mist">@leo.pixels · 5h</span>
+              </p>
+              <p class="mt-1">Trimming spaces and slicing strings all day.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-ink py-6 text-center text-cloud">
+      <div class="flex justify-center gap-6 text-lg">
+        <a href="#" aria-label="Instagram" class="transition hover:text-aqua"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="GitHub" class="transition hover:text-aqua"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="X" class="transition hover:text-aqua"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <p class="mt-3 text-sm">&copy; 2026 Chirp. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
