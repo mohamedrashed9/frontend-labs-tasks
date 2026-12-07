@@ -43,15 +43,18 @@
           <span>Chirp</span>
         </a>
 
-        <div class="flex items-center gap-3">
-          <span class="hidden font-semibold sm:inline">Hi, <span id="greeting-name">Guest</span>!</span>
+        <div class="flex min-w-0 items-center gap-3">
+          <span class="flex min-w-0 font-semibold">
+            Hi,&nbsp;<span id="greeting-name" class="truncate">Guest</span>!
+          </span>
           <button
             type="button"
             data-action="create-post"
-            class="flex items-center gap-2 rounded-full bg-grape px-4 py-2 font-bold text-cloud transition hover:bg-grape/90"
+            aria-label="Write a post"
+            class="flex shrink-0 items-center gap-2 rounded-full bg-grape px-4 py-2 font-bold text-cloud transition hover:bg-grape/90"
           >
             <i class="fa-solid fa-feather-pointed"></i>
-            <span>Write a post</span>
+            <span class="hidden sm:inline">Write a post</span>
           </button>
         </div>
       </div>
