@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyPass – Boarding Pass Maker</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+
+        --color-navy: #0b2545;
+        --color-azure: #1d6fe0;
+        --color-sunrise: #ff8a3d;
+        --color-palm: #16a34a;
+        --color-ember: #dc2626;
+        --color-mist: #eef3fb;
+        --color-paper: #ffffff;
+        --color-haze: #64748b;
+      }
+
+      @utility label {
+        @apply text-xs font-medium tracking-widest text-haze uppercase;
+      }
+
+      @utility trip-button {
+        @apply flex items-center justify-center gap-2 rounded-full bg-mist py-2 font-semibold transition hover:bg-azure hover:text-paper;
+      }
+    </style>
+  </head>
+
+  <body class="flex min-h-screen flex-col bg-mist font-sans text-navy">
+    <header class="sticky top-0 z-10 bg-paper shadow-sm">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+        <a href="#" class="flex items-center gap-2 text-2xl font-bold text-azure">
+          <i class="fa-solid fa-plane"></i>
+          <span>SkyPass</span>
+        </a>
+
+        <div class="flex items-center gap-3">
+          <span class="font-semibold">Hi, <span id="greeting-name">Guest</span>!</span>
+          <button
+            type="button"
+            data-action="add-note"
+            aria-label="Add a note"
+            class="flex items-center gap-2 rounded-full bg-sunrise px-4 py-2 font-semibold transition hover:bg-navy hover:text-paper"
+          >
+            <i class="fa-solid fa-note-sticky"></i>
+            <span class="hidden sm:inline">Add a note</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto grid w-full max-w-6xl flex-1 items-start gap-6 px-4 py-6 lg:grid-cols-[1fr_2fr]">
+      <aside class="overflow-hidden rounded-2xl bg-paper shadow-sm">
+        <img src="images/panel-art.svg" alt="" class="h-40 w-full object-cover" />
+        <div class="p-5">
+          <h2 class="text-xl font-bold">Your Trip</h2>
+          <p class="mt-1 text-sm text-haze">
+            Fill in your details and watch your boarding pass update.
+          </p>
+
+          <div class="mt-4 flex flex-col gap-2">
+            <button type="button" id="edit-name-btn" class="trip-button">
+              <i class="fa-solid fa-user-pen"></i>
+              <span>Edit name</span>
+            </button>
+            <button type="button" id="set-route-btn" class="trip-button">
+              <i class="fa-solid fa-route"></i>
+              <span>Set route</span>
+            </button>
+            <button type="button" id="choose-seat-btn" class="trip-button">
+              <i class="fa-solid fa-chair"></i>
+              <span>Choose seat</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <section class="flex min-w-0 flex-col gap-6">
+        <article class="overflow-hidden rounded-3xl bg-paper shadow-md">
+          <img src="images/pass-banner.svg" alt="" class="h-24 w-full object-cover" />
+
+          <div class="p-6">
+            <p class="label font-semibold">SkyPass Airlines · Boarding Pass</p>
+
+            <div class="mt-4 flex items-center gap-3">
+              <div
+                id="avatar"
+                class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-azure text-xl font-bold text-paper"
+              >
+                GP
+              </div>
+              <div class="min-w-0">
+                <p class="label">Passenger</p>
+                <p id="pass-name" class="truncate text-xl font-bold">Guest Passenger</p>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-center justify-between gap-2">
+              <div>
+                <p class="label">From</p>
+                <p id="pass-from" class="text-4xl font-bold sm:text-5xl">CAI</p>
+              </div>
+              <i class="fa-solid fa-plane text-3xl text-sunrise"></i>
+              <div class="text-right">
+                <p class="label">To</p>
+                <p id="pass-to" class="text-4xl font-bold sm:text-5xl">DXB</p>
+              </div>
+            </div>
+
+            <dl class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              <div>
+                <dt class="label">Flight</dt>
+                <dd class="text-lg font-semibold">SP 204</dd>
+              </div>
+              <div>
+                <dt class="label">Gate</dt>
+                <dd class="text-lg font-semibold">B7</dd>
+              </div>
+              <div>
+                <dt class="label">Seat</dt>
+                <dd id="pass-seat" class="text-lg font-semibold">12A</dd>
+              </div>
+              <div>
+                <dt class="label">Boarding</dt>
+                <dd class="text-lg font-semibold">14:30</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="mx-6 border-t-2 border-dashed border-haze/40"></div>
+          <img src="images/barcode.svg" alt="Barcode" class="h-20 w-full object-contain p-4" />
+        </article>
+
+        <div class="rounded-2xl bg-paper p-5 shadow-sm">
+          <h2 class="flex items-center gap-2 text-lg font-bold">
+            <i class="fa-solid fa-suitcase-rolling text-azure"></i>
+            <span>Trip notes (<span id="note-count">1</span>)</span>
+          </h2>
+
+          <ul id="notes" class="mt-3 flex flex-col gap-2">
+            <li class="flex gap-3 rounded-xl bg-mist p-3">
+              <i class="fa-solid fa-note-sticky mt-1 text-sunrise"></i>
+              <span>Window seat if possible, please.</span>
+            </li>
+          </ul>
+
+          <button
+            type="button"
+            data-action="add-note"
+            class="mt-4 rounded-full bg-azure px-5 py-2 font-semibold text-paper transition hover:bg-navy"
+          >
+            Add a note
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-navy py-6 text-center text-sm text-mist">
+      <div class="flex justify-center gap-5 text-base">
+        <a href="#" aria-label="Instagram" class="transition hover:text-sunrise"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="transition hover:text-sunrise"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="X" class="transition hover:text-sunrise"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <p class="mt-3">&copy; 2026 SkyPass. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
