@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>After Dark Museum Route</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+        --font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
+
+        --color-night: #111315; /* page background / dark gallery wall */
+        --color-panel: #1b1f1b; /* cards and control panels */
+        --color-line: #30352f; /* borders and separators */
+        --color-lime: #c9f23b; /* primary actions and route identity */
+        --color-sky: #75d4ff; /* secondary accents and night details */
+        --color-coral: #ff8066; /* remove and warning actions */
+        --color-paper: #f2f1e9; /* main text */
+        --color-muted: #aeb3a8; /* supporting text */
+        --color-meta: #858b80; /* metadata and labels */
+      }
+
+      @utility label {
+        @apply font-mono text-xs tracking-widest text-meta uppercase;
+      }
+
+      @utility control-button {
+        @apply flex w-full items-center gap-3 border border-meta/60 px-4 py-2.5 text-left text-sm font-semibold transition hover:border-lime focus-visible:border-lime focus-visible:outline-none;
+      }
+    </style>
+  </head>
+
+  <body class="flex min-h-screen flex-col bg-night font-sans text-paper">
+    <header class="border-b border-line">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-6">
+        <div>
+          <p class="font-mono text-xs tracking-[.35em] text-lime uppercase">
+            City Museum / Late Opening
+          </p>
+          <h1 class="mt-2 text-4xl font-bold sm:text-5xl">
+            After Dark <span class="text-lime">Route</span>
+          </h1>
+        </div>
+
+        <div class="flex flex-col items-end gap-2 text-right">
+          <p class="label hidden tracking-normal sm:block">Friday / 19:00–23:00</p>
+          <i class="fa-solid fa-moon text-3xl text-sky" aria-hidden="true"></i>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto grid w-full max-w-6xl flex-1 items-start gap-6 px-5 py-8 lg:grid-cols-[1fr_2fr]">
+      <aside class="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
+        <section class="border-l-4 border-lime bg-panel p-6" aria-label="Route summary">
+          <p class="label">Tonight's route</p>
+          <p id="stopCount" class="mt-1 text-5xl font-bold text-lime">0</p>
+          <p class="mt-1 text-xs text-meta">stops selected</p>
+
+          <hr class="my-5 border-line" />
+
+          <p class="label">Estimated time</p>
+          <p id="totalTime" class="mt-2 text-3xl font-bold">0 min</p>
+        </section>
+
+        <section class="border border-line p-5" aria-label="Route controls">
+          <p class="label">Route controls</p>
+
+          <div class="mt-4 grid gap-2">
+            <button type="button" id="sort-btn" class="control-button">
+              <i class="fa-solid fa-arrow-down-wide-short text-lime" aria-hidden="true"></i>
+              Shortest visit first
+            </button>
+
+            <button type="button" id="reverse-btn" class="control-button hover:border-sky">
+              <i class="fa-solid fa-repeat text-sky" aria-hidden="true"></i>
+              Reverse route
+            </button>
+
+            <button
+              type="button"
+              id="add-btn"
+              class="control-button border-lime bg-lime text-night hover:bg-paper hover:border-paper"
+            >
+              <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              Add a stop
+            </button>
+          </div>
+        </section>
+      </aside>
+
+      <section aria-labelledby="stops-title">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div class="min-w-0">
+            <h2 id="stops-title" class="text-3xl font-bold">Choose your stops.</h2>
+            <p class="mt-2 text-muted">
+              Build a calm route through the museum before the lights come on.
+            </p>
+          </div>
+
+          <button
+            type="button"
+            id="remove-btn"
+            class="flex shrink-0 items-center gap-3 self-start border border-coral px-4 py-2 text-sm font-semibold sm:self-auto text-coral transition hover:bg-coral hover:text-night"
+          >
+            <i class="fa-solid fa-minus" aria-hidden="true"></i>
+            Remove by number
+          </button>
+        </div>
+
+        <p
+          id="message"
+          role="status"
+          class="mt-5 hidden border border-line border-l-4 border-l-sky bg-panel px-4 py-3 text-sm"
+        ></p>
+
+        <div id="exhibitList" class="mt-6 grid gap-4 sm:grid-cols-2"></div>
+      </section>
+    </main>
+
+    <footer class="border-t border-line py-6 text-center">
+      <p class="font-mono text-xs text-muted">
+        <i class="fa-solid fa-ticket mr-2 text-lime" aria-hidden="true"></i>
+        Keep this ticket. The night is yours.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
