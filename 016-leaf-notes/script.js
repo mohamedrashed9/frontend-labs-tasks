@@ -67,14 +67,14 @@ function createPlantCard(plant) {
         <i class="fa-solid fa-seedling" aria-hidden="true"></i>
       </span>
       <div class="min-w-0">
-        <p class="font-mono text-xs tracking-wider break-words text-fog uppercase">${escapeHtml(plant.type)}</p>
+        <p class="font-mono text-tiny tracking-wider break-words text-fog uppercase">${escapeHtml(plant.type)}</p>
         <h3 class="mt-1 text-xl font-extrabold break-words">${escapeHtml(plant.name)}</h3>
       </div>
     </div>
     <div class="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-3 text-xs text-fog">
       <span><i class="fa-regular fa-clock mr-1 text-clay" aria-hidden="true"></i>Every ${plant.waterDays} ${plant.waterDays === 1 ? "day" : "days"}</span>
       <span><i class="fa-solid fa-sun mr-1 text-clay" aria-hidden="true"></i>${plant.light} light</span>
-      <span class="rounded-full px-2 py-1 font-mono uppercase ${badgeStyle}">${plant.watered ? "Watered" : "Needs water"}</span>
+      <span class="rounded-full px-2 py-1 font-mono text-tiny uppercase ${badgeStyle}">${plant.watered ? "Watered" : "Needs water"}</span>
       <button
         type="button"
         ${plant.watered ? "disabled" : ""}
