@@ -54,31 +54,31 @@ function loadPlants() {
 function createPlantCard(plant) {
   const card = document.createElement("article");
   card.className =
-    "flex flex-col gap-4 py-5 md:flex-row md:items-center md:justify-between";
+    "flex flex-col gap-4 py-6 md:flex-row md:items-center md:justify-between";
 
-  const badgeStyle = plant.watered ? "bg-butter text-ink" : "bg-white text-fog";
+  const badgeStyle = plant.watered ? "rounded-full bg-butter px-2 py-1" : "";
   const buttonStyle = plant.watered
-    ? "cursor-not-allowed border-rule text-fog/60"
-    : "cursor-pointer border-herb bg-herb text-white transition hover:border-ink hover:bg-ink";
+    ? "cursor-not-allowed border border-rule"
+    : "cursor-pointer bg-herb text-white transition hover:bg-ink";
 
   card.innerHTML = `
-    <div class="flex min-w-0 items-center gap-4">
+    <div class="flex min-w-0 items-center gap-3">
       <span class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-butter text-2xl">
         <i class="fa-solid fa-seedling" aria-hidden="true"></i>
       </span>
       <div class="min-w-0">
-        <p class="font-mono text-tiny tracking-wider break-words text-fog uppercase">${escapeHtml(plant.type)}</p>
+        <p class="pt-1 text-xs leading-5 tracking-widest break-words text-fog uppercase">${escapeHtml(plant.type)}</p>
         <h3 class="mt-1 text-xl font-extrabold break-words">${escapeHtml(plant.name)}</h3>
       </div>
     </div>
-    <div class="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-3 text-xs text-fog">
-      <span><i class="fa-regular fa-clock mr-1 text-clay" aria-hidden="true"></i>Every ${plant.waterDays} ${plant.waterDays === 1 ? "day" : "days"}</span>
+    <div class="flex shrink-0 flex-wrap items-center gap-4 text-xs text-fog">
+      <span><i class="fa-regular fa-clock mr-1 text-clay" aria-hidden="true"></i> Every ${plant.waterDays} ${plant.waterDays === 1 ? "day" : "days"}</span>
       <span><i class="fa-solid fa-sun mr-1 text-clay" aria-hidden="true"></i>${plant.light} light</span>
-      <span class="rounded-full px-2 py-1 font-mono text-tiny uppercase ${badgeStyle}">${plant.watered ? "Watered" : "Needs water"}</span>
+      <span class="text-tiny uppercase ${badgeStyle}">${plant.watered ? "Watered" : "Needs water"}</span>
       <button
         type="button"
         ${plant.watered ? "disabled" : ""}
-        class="rounded-lg border px-3 py-2 font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herb ${buttonStyle}"
+        class="rounded-lg px-4 py-2 font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-herb ${buttonStyle}"
       >
         ${plant.watered ? "Watered today" : "Mark watered"}
       </button>
